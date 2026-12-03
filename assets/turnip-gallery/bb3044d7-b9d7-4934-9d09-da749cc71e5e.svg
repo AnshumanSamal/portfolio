@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="8.97436" height="8.97436" viewBox="0 0 8.97436 8.97436" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<mask id="mask0_0_115" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="9" height="9">
+<rect id="Rectangle 2422" width="8.97436" height="8.97436" fill="#17202A"/>
+</mask>
+<g mask="url(#mask0_0_115)">
+<path id="Union" d="M1.70628 2.69243C2.00355 2.69243 2.24418 2.9333 2.24437 3.23052V8.4356C2.24437 8.73298 2.00366 8.97466 1.70628 8.97466H1.21312C0.915732 8.97466 0.674053 8.73298 0.674053 8.4356V3.23052C0.674243 2.9333 0.915849 2.69243 1.21312 2.69243H1.70628ZM4.73558 5.00801e-05C5.03263 0.000266738 5.27343 0.241081 5.27366 0.538136V8.4356C5.27366 8.73285 5.03278 8.97444 4.73558 8.97466H4.24144C3.94412 8.97458 3.70335 8.73293 3.70335 8.4356V0.538136C3.70358 0.240998 3.94426 0.000131267 4.24144 5.00801e-05H4.73558ZM7.7639 4.48735C8.06118 4.48735 8.3028 4.72819 8.30296 5.02544V8.4356C8.30296 8.73298 8.06128 8.97466 7.7639 8.97466H7.27073C6.97335 8.97466 6.73167 8.73298 6.73167 8.4356V5.02544C6.73183 4.72819 6.97345 4.48735 7.27073 4.48735H7.7639Z" fill="url(#paint0_radial_0_115)"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_115" cx="0" cy="0" r="1" gradientTransform="matrix(-8.41136 7.85273 -24.0568 -28.063 10.3569 4.80644e-05)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6FCF97"/>
+<stop offset="0.544105" stop-color="#6FCF97"/>
+<stop offset="0.972945" stop-color="#FFD73F"/>
+</radialGradient>
+</defs>
+</svg>

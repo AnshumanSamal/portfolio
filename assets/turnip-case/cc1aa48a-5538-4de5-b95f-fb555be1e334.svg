@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="28.7179" height="28.7179" viewBox="0 0 28.7179 28.7179" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Profile-Icon">
+<g clip-path="url(#paint0_diamond_0_69_clip_path)" data-figma-skip-parse="true"><g transform="matrix(0.0114656 -0.0208036 0.0334077 0.01583 4.94684 22.8547)"><rect x="0" y="0" width="1322.83" height="655.585" fill="url(#paint0_diamond_0_69)" opacity="1" shape-rendering="crispEdges"/><rect x="0" y="0" width="1322.83" height="655.585" transform="scale(1 -1)" fill="url(#paint0_diamond_0_69)" opacity="1" shape-rendering="crispEdges"/><rect x="0" y="0" width="1322.83" height="655.585" transform="scale(-1 1)" fill="url(#paint0_diamond_0_69)" opacity="1" shape-rendering="crispEdges"/><rect x="0" y="0" width="1322.83" height="655.585" transform="scale(-1)" fill="url(#paint0_diamond_0_69)" opacity="1" shape-rendering="crispEdges"/></g></g><rect width="28.7179" height="28.7179" rx="14.359" data-figma-gradient-fill="{&#34;type&#34;:&#34;GRADIENT_DIAMOND&#34;,&#34;stops&#34;:[{&#34;color&#34;:{&#34;r&#34;:0.92941176891326904,&#34;g&#34;:0.3647058904170990,&#34;b&#34;:0.55294120311737061,&#34;a&#34;:1.0},&#34;position&#34;:0.16475653648376465},{&#34;color&#34;:{&#34;r&#34;:0.98431372642517090,&#34;g&#34;:0.78431373834609985,&#34;b&#34;:0.67058825492858887,&#34;a&#34;:1.0},&#34;position&#34;:0.96232312917709351}],&#34;transform&#34;:{&#34;m00&#34;:22.931159973144531,&#34;m01&#34;:66.815460205078125,&#34;m02&#34;:-39.926467895507812,&#34;m10&#34;:-41.607196807861328,&#34;m11&#34;:31.6599121093750,&#34;m12&#34;:27.828342437744141},&#34;opacity&#34;:1.0,&#34;blendMode&#34;:&#34;NORMAL&#34;,&#34;stopsVar&#34;:[],&#34;visible&#34;:true}"/>
+</g>
+<defs>
+<clipPath id="paint0_diamond_0_69_clip_path"><rect width="28.7179" height="28.7179" rx="14.359"/></clipPath><linearGradient id="paint0_diamond_0_69" x1="0" y1="0" x2="500" y2="500" gradientUnits="userSpaceOnUse">
+<stop offset="0.164757" stop-color="#ED5D8D"/>
+<stop offset="0.962323" stop-color="#FBC8AB"/>
+</linearGradient>
+</defs>
+</svg>

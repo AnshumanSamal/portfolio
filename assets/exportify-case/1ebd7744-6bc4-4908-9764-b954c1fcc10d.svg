@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="13.7556" height="13.7556" viewBox="0 0 13.7556 13.7556" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Linear / Arrows Action / Login 3">
+<g clip-path="url(#clip0_0_362)">
+<path id="Vector" d="M4.58519 9.17039C4.58519 10.7915 4.58519 11.6021 5.08881 12.1057C5.59242 12.6093 6.40298 12.6093 8.02409 12.6093H8.59724C10.2183 12.6093 11.0289 12.6093 11.5325 12.1057C12.0361 11.6021 12.0361 10.7915 12.0361 9.17039V4.58519C12.0361 2.96408 12.0361 2.15353 11.5325 1.64991C11.0289 1.1463 10.2183 1.1463 8.59724 1.1463H8.02409C6.40298 1.1463 5.59242 1.1463 5.08881 1.64991C4.58519 2.15353 4.58519 2.96408 4.58519 4.58519" stroke-width="1.03167" stroke-linecap="round" stroke="#D6BBFB"/>
+<path id="Vector_2" d="M4.58519 11.1764C3.23427 11.1764 2.55881 11.1764 2.13913 10.7567C1.71945 10.3371 1.71945 9.66159 1.71945 8.31066V5.44492C1.71945 4.09399 1.71945 3.41853 2.13913 2.99885C2.55881 2.57917 3.23427 2.57917 4.58519 2.57917" stroke-width="1.03167" stroke="#D6BBFB"/>
+<path id="Vector_3" d="M3.4389 6.87779L8.59724 6.87779M7.16437 5.44492L8.59724 6.87779L7.16437 8.31066" stroke-width="1.03167" stroke-linecap="round" stroke-linejoin="round" stroke="#D6BBFB"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_362">
+<rect width="13.7556" height="13.7556" rx="3.4389" fill="white"/>
+</clipPath>
+</defs>
+</svg>

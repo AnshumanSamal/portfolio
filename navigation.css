@@ -1,0 +1,31 @@
+/* Shared fixed navigation and its reserved space on every page. */
+:root{--navigation-height:103px}
+html{scroll-padding-top:calc(var(--navigation-height) + 20px)}
+body{padding-top:var(--navigation-height)}
+body[class] .site-header{position:fixed;top:0;inset-inline:0;z-index:100;width:100%;height:var(--navigation-height);margin-top:0;background:inherit}
+.skip-link{position:fixed;z-index:101}
+@media(max-width:760px){
+  :root{--navigation-height:124px}
+}
+/* Reuse Crib's back icon, recolored for the light page backgrounds. */
+.exploring-icon{display:block;flex:none;width:16px;height:18px;filter:brightness(0) opacity(.73)}
+.back-to-work,.turnip-back,.exportify-back{gap:8px}
+
+/* Gentle native transitions between local pages; links retain normal browser behavior. */
+@view-transition{navigation:auto}
+.site-header{view-transition-name:site-navigation}
+::view-transition-old(root){animation:page-fade-out 300ms ease-in-out both}
+::view-transition-new(root){animation:page-fade-in 500ms ease-in-out both}
+::view-transition-group(site-navigation){animation-duration:500ms}
+body>main{animation:content-arrive 700ms cubic-bezier(.22,1,.36,1) both}
+.site-header nav a{transition:color 180ms ease,opacity 180ms ease}
+.site-header nav a:hover{opacity:.7}
+@keyframes page-fade-out{to{opacity:0}}
+@keyframes page-fade-in{from{opacity:0}to{opacity:1}}
+@keyframes content-arrive{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  body>main{animation:none}
+  .site-header nav a{transition:none}
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none}
+}

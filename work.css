@@ -1,0 +1,70 @@
+/* Work-page styles are scoped so the home page retains its split scrolling layout. */
+body.work-page{display:block;height:auto;overflow:visible}
+.work-page .work-main{display:block;min-height:0;overflow:visible;max-width:1440px;margin:0 auto}
+.work-heading{text-align:center;padding:59px 24px 0;margin-bottom:60px}
+.work-heading h1{font:700 24px/48px var(--mono);margin:0;height:48px}
+.work-heading h1 span{font:400 40px/48px 'Meow Script',cursive}
+.work-heading .stars,.archive-heading .stars{justify-content:center;margin:10px 0 30px}
+.work-heading>p,.archive-heading>p{font:500 20px/21px var(--body);color:var(--muted);margin:0}
+.work-grid{display:grid;grid-template-columns:616fr 626fr;column-gap:98px;row-gap:60px;margin:0 50px}
+.work-grid .project{min-width:0}
+.work-grid .project-number{font:800 20px/21px var(--body);color:#000;text-align:center;margin:0 0 10px;min-height:0}
+.work-grid .project-image{margin-bottom:16px;aspect-ratio:616/209}
+.work-grid .project:nth-child(even) .project-image{aspect-ratio:626/209}
+.read-more{display:block;border:0;border-bottom:1px dashed var(--muted);padding:0 0 1px;margin-top:10px;background:none;color:var(--muted);font:600 14px/18px var(--mono);opacity:1;cursor:default}
+.archive{margin-top:60px}
+.archive-heading{text-align:center;margin-bottom:60px;padding:0 24px}
+.archive-heading h2{font:700 24px/31px var(--mono);height:auto;margin:0}
+.archive-gallery{display:flex;gap:30px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding-inline:50px;padding:0 50px 0;scrollbar-width:none}
+.archive-gallery::-webkit-scrollbar{display:none}
+.archive-gallery:focus-visible{outline:2px solid #5689ea;outline-offset:-2px}
+.archive-gallery>img,.archive-placeholder{flex:0 0 290px;width:290px;height:487px;border-radius:10px;scroll-snap-align:start}
+.archive-placeholder{background:#d6bbfb}
+.work-contact{margin:51px 50px 31px}
+.work-page .site-footer{padding-top:15px;padding-bottom:30px}
+@media(max-width:1100px){.work-grid{margin-inline:30px;column-gap:40px}.archive-gallery{padding-inline:30px;scroll-padding-inline:30px}.work-contact{margin-inline:30px}}
+@media(max-width:760px){
+  .work-page .site-header{margin-top:40px;height:124px;min-height:0;padding:18px 24px 12px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:12px;flex-wrap:nowrap}
+  .work-page .site-header nav{width:100%;justify-content:space-between;gap:0;font-size:12px;line-height:16px;letter-spacing:0}
+  .work-page .site-header nav a,.work-page .site-header nav span{height:40px;padding:12px 0}
+  .work-heading{padding:50px 16px 0;margin-bottom:50px}
+  .work-heading .stars{margin-bottom:31px}
+  .work-heading>p,.archive-heading>p{font-size:16px;line-height:17px}
+  .work-heading>p{text-align:left}
+  .work-grid{grid-template-columns:1fr;margin-inline:16px;gap:50px}
+  .work-grid .project-number{display:none}
+  .work-grid picture{display:block}
+  .work-grid .project-image,.work-grid .project:nth-child(even) .project-image{width:100%;height:auto;aspect-ratio:380/128;object-fit:fill;margin-bottom:10px;border-radius:7.4px}
+  .work-grid h3{font-size:13px;line-height:14px;margin-bottom:10px}
+  .work-grid .project>p{font-size:11px;line-height:14px;min-height:0}
+  .read-more{font-size:12px;line-height:16px;margin:0;padding:10px 0 12px;border:0;text-decoration:underline;text-decoration-style:dashed;text-underline-offset:3px}
+  .archive{margin-top:50px;padding-top:49px;border-top:1px dashed var(--rule)}
+  .archive-heading{padding-inline:16px;margin-bottom:50px}
+  .archive-heading .stars{margin-bottom:20px}
+  .archive-gallery{padding-inline:16px;scroll-padding-inline:16px;gap:30px}
+  .archive-gallery>img,.archive-placeholder{width:290px;height:487px;flex-basis:290px}
+  .work-contact{margin:50px 16px;line-height:17px}
+  .work-contact .socials{font-weight:700}
+  .work-page .site-footer{padding:19px 16px 20px;gap:12px;flex-wrap:nowrap}
+  .work-page .site-footer p{font-size:11px;line-height:16px;white-space:nowrap}
+}
+/* A complete repeated group makes the slow loop seamless. */
+.archive-gallery{display:block;overflow-x:hidden;scroll-snap-type:none}
+.archive-track{display:flex;width:max-content;animation:archive-drift 80s linear infinite;will-change:transform}
+.archive-group{display:flex;gap:30px;padding-right:30px;flex:none}
+.archive-card{display:block;flex:0 0 290px;width:290px;height:487px;border-radius:10px;overflow:hidden;background:#d6bbfb}
+.archive-card video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+.archive-gallery:hover .archive-track,.archive-gallery:focus-within .archive-track,.archive-gallery.is-paused .archive-track{animation-play-state:paused}
+.archive-toggle{display:block;margin:12px 50px 0;padding:8px 0;border:0;background:none;color:var(--muted);font:500 12px/18px var(--mono);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.archive-toggle:focus-visible{outline:2px solid #5689ea;outline-offset:4px}
+@keyframes archive-drift{to{transform:translateX(-50%)}}
+@media(max-width:1100px){.archive-toggle{margin-left:30px}}
+@media(max-width:760px){.archive-toggle{margin-left:16px}}
+@media(prefers-reduced-motion:reduce){.archive-track{animation:none;transform:none}.archive-gallery{overflow-x:auto}.archive-group[aria-hidden]{display:none}}
+/* Turn the landscape Hello animation into a portrait presentation. */
+.archive-card:has(video[src$="archive-video-1.mp4"]){position:relative}
+.archive-card video[src$="archive-video-1.mp4"]{position:absolute;left:50%;top:50%;width:487px;height:290px;max-width:none;transform:translate(-50%,-50%) rotate(90deg);object-fit:contain}
+
+/* Preserve artwork proportions inside fixed-size carousel cards. */
+img.archive-card{object-fit:contain}
+img.archive-card[src$="kaka-poster.png"]{background:#ecd9ca}

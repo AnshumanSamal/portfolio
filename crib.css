@@ -1,0 +1,187 @@
+@font-face{font-family:Gilroy;src:url('assets/crib-case/Gilroy-Medium.ttf');font-weight:500;font-display:swap}
+@font-face{font-family:Gilroy;src:url('assets/crib-case/Gilroy-SemiBold.ttf');font-weight:600;font-display:swap}
+@font-face{font-family:Gilroy;src:url('assets/crib-case/Gilroy-Bold.ttf');font-weight:700;font-display:swap}
+@font-face{font-family:Gilroy;src:url('assets/crib-case/Gilroy-Black.ttf');font-weight:900;font-display:swap}
+@font-face{font-family:Satoshi;src:url('assets/crib-case/Satoshi-Bold.otf');font-weight:700;font-display:swap}
+.crib-page{--paper:#111;--ink:#f4f4f4;--rule:#353535;display:block;height:auto;overflow:visible;background:#111;color:#f4f4f4;font:600 20px/35px Gilroy,sans-serif}
+.crib-page .site-header{max-width:1378px;margin-inline:auto;color:#fff}
+.crib-page .back-link{display:flex;align-items:center;gap:8px;width:max-content;margin:15px auto 0;max-width:calc(100% - 100px);width:calc(100% - 100px);max-width:1278px;height:55px;font:400 14px/35px var(--mono)}
+.back-link img{display:block;filter:none}
+.case-study{display:flex;flex-direction:column;gap:150px;min-height:0;overflow:visible;width:100%;max-width:1378px;margin:50px auto 0;padding:0 43px 144px 127px}
+.case-study section{width:100%;max-width:1120px;min-width:0}
+.case-study p,.case-study h1,.case-study h2,.case-study h3,.case-study figure,.case-study ul,.case-study ol,.case-study dl,.case-study dd{margin:0}
+.case-study h2{font:600 50px/1.15 Gilroy,sans-serif;height:auto;color:#fff}
+.case-study h3{color:#fff;font:600 30px/1.2 Gilroy,sans-serif}
+.case-study picture{display:block;width:100%;min-width:0}
+.case-study picture img{display:block;width:100%;height:auto}
+.case-study img{max-width:100%}
+.case-study .case-hero{max-width:none;display:flex;flex-direction:column;gap:40px}
+.case-title{min-height:177px;display:flex;flex-direction:column;gap:25px;justify-content:center}
+.case-title h1{font:700 64px/1 Satoshi,sans-serif;letter-spacing:.64px}
+.case-title p{color:#0070dd;font:600 50px/60px Gilroy,sans-serif;letter-spacing:.5px}
+.case-title p span{background:linear-gradient(90deg,#ff671f 0%,#fff 50%,#046a38 100%);background-clip:text;color:transparent}
+.case-study .hero-art{max-width:1120px;border-radius:12px;overflow:hidden}
+.hero-description em{color:#6554c0;font-style:normal}
+.overview{display:flex;flex-direction:column;gap:100px;padding-top:0}
+.context{display:grid;grid-template-columns:186px minmax(0,1fr);gap:40px;align-items:start}
+.case-study .context h2{font:500 20px/35px Gilroy,sans-serif;display:flex;gap:17px;align-items:center}
+.context h2 img{flex-shrink:0}
+.context p{font-size:24px;line-height:35px;font-weight:600}
+.context:first-child p{font-weight:700}
+.facts{display:flex;flex-direction:column;gap:100px}
+.facts>div{display:grid;grid-template-columns:186px minmax(0,1fr);gap:40px}
+.facts dt{font-weight:500;font-size:20px}
+.facts dd{font-size:24px;line-height:35px}
+.facts small{display:block;font:500 15px/35px Inter,sans-serif}
+.facts>div:nth-child(n+3) dd{font-size:20px}
+.contribution{display:flex;flex-direction:column;gap:60px}
+.contribution-grid{display:grid;grid-template-columns:40% 20% 40%;align-items:center}
+.contribution article{background:#212426;border-radius:12px;padding:26px 22px;min-height:403px}
+.badge{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:45px;background:#000;width:max-content;max-width:100%;color:#ffff32;font:900 15px/24px Gilroy,sans-serif;margin-bottom:29px}
+.badge img{flex-shrink:0}
+.contribution article h3{font-size:20px;font-weight:900;margin-bottom:16px}
+.contribution article p{font-size:12px;line-height:26px;font-weight:500;letter-spacing:.12px}
+.result-arrow{display:flex;justify-content:center;padding:0 32px}
+.arrow-mobile{display:none}
+.journey{display:flex;flex-direction:column;gap:40px}
+.journey>h2{margin-bottom:34px}
+.milestone{display:flex;align-items:center;gap:24px;font-weight:900;font-size:30px;line-height:29px;color:#fff}
+.milestone span{height:2px;background:#ff3a81;flex:1}
+.milestone b{font-weight:900;white-space:nowrap}
+.journey-card{border:2px solid #ff3a81;border-radius:12px;background:#212426;position:relative;overflow:hidden;min-height:445px;padding:44px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:100px}
+.journey-card h3{font-family:Satoshi,sans-serif;max-width:740px}
+.journey-card p{font-size:15.811px;line-height:22.839px;font-weight:500;max-width:708px;position:relative;z-index:1}
+.journey-card picture{position:absolute;left:71.7%;top:44px;width:430.5px}
+.case-study .project-story{display:flex;flex-direction:column;gap:37px;margin-top:-76px}
+.project-story h2{font-weight:900;line-height:1.1}
+.project-story h2 span{color:#b0b0b0;font:inherit}
+.project-story .milestone{margin-bottom:14px}
+.project-story>img{display:block;height:auto}
+.discussion{width:100%}
+.feedback{width:724px}
+.centered{align-self:center}
+.case-study .nda{font-size:16px;align-self:center;margin-top:-32px}
+.food-discussion{width:542px}
+.food-features>p+p{margin-top:25px}
+.food-features ol{padding-left:22px}
+.plus-description>h3{font-size:20px;margin-top:30px;font-weight:600;line-height:35px}
+.press{display:flex;flex-direction:column;gap:40px}
+.case-study .press h2{font-size:30px;line-height:1.2}
+.press-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:start}
+.press-grid article{background:#212426;border-radius:12px;padding:18px 16px 24px;min-height:416px}
+.press-grid img{width:100%;height:240px;object-fit:cover;border-radius:8px;display:block;margin-bottom:29px}
+.press-grid article:nth-child(2) img{height:223px}
+.case-study .press-grid h3{font-size:22px;line-height:30px;letter-spacing:.22px}
+.learnings{position:relative;display:flex;flex-direction:column;gap:40px}
+.learnings>p{line-height:30px}
+.learnings ul{padding-left:60px;display:flex;flex-direction:column;gap:40px}
+.learnings li::marker{font-size:32px}
+.case-study .learnings h3{font-size:40px;line-height:1.18;letter-spacing:.4px}
+.learnings li p{max-width:732px;line-height:30px;margin-top:16px}
+.learning-art{position:absolute;right:0;top:50%;width:221px;height:221px}
+.case-study .memories{max-width:none;display:flex;flex-direction:column;gap:20px}
+.case-study .memories>h2{font-size:40px;line-height:1.2}
+.memories>p{max-width:1046px;line-height:30px}
+.memory-grid{margin-top:30px;background:#212426;border:3px solid #ff3a81;border-radius:12px;padding:25px 6.8%;display:grid;grid-template-columns:1.95fr .845fr .845fr;column-gap:6%;row-gap:28px;align-items:start}
+.memory-grid figure{min-width:0}
+.memory-grid h3{font:700 20px/20px Satoshi,sans-serif;margin-bottom:12px;white-space:nowrap}
+.memory-grid img{display:block;width:100%;height:auto;border-radius:12px;object-fit:cover}
+.cricket{grid-row:span 2}
+.cricket img{aspect-ratio:473/353}
+.cricket figcaption{font-size:12px;line-height:20px;margin-top:11px}
+.workspace img,.handoff img{aspect-ratio:205/193}
+.rocky{grid-column:2/4}
+.rocky img{max-width:336px;aspect-ratio:336/176}
+.rocky figcaption{font-size:20px;line-height:20px;margin-top:10px;white-space:nowrap}
+.case-study .case-contact{max-width:none;display:grid;grid-template-columns:400px minmax(0,1fr);gap:136px;align-items:center}
+.case-contact>img{width:400px;height:auto}
+.case-study .case-contact h2{font:400 40px/1.2 'Russo One',sans-serif;letter-spacing:7.2px;margin-bottom:20px}
+.case-contact p{font:400 20px/30px Inter,sans-serif}
+.case-contact a{font-weight:700;overflow-wrap:anywhere}
+@media(min-width:761px) and (max-width:1200px){
+.case-study{padding-inline:50px;gap:110px}.case-title p{font-size:44px}.contribution article{min-height:440px}.contribution-grid{grid-template-columns:44% 12% 44%}.result-arrow{padding:12px}.journey-card{gap:50px}.journey-card h3,.journey-card p{max-width:65%}.memory-grid{padding:24px;gap:24px}.memory-grid h3{white-space:normal}.rocky figcaption{white-space:normal}.case-study .case-contact{grid-template-columns:30% 1fr;gap:60px}.learning-art{width:140px;height:140px;opacity:.8}.learnings li p{max-width:80%}.press-grid{gap:20px}.press-grid img{height:auto}.press-grid article:nth-child(2) img{height:auto}}
+@media(max-width:760px){
+.crib-page{font-size:16px;line-height:26px;font-weight:500}
+.crib-page .site-header{margin-top:0;height:124px;min-height:0;padding:18px 24px 12px;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:12px;flex-wrap:nowrap}
+.crib-page .site-header nav{width:100%;justify-content:space-between;gap:0;font-size:12px;line-height:16px;letter-spacing:0}
+.crib-page .site-header nav a{height:40px;padding:12px 0}
+.crib-page .back-link{margin:32px 24px 0;width:max-content;height:40px;font-size:12px;line-height:16px}
+.case-study{margin-top:28px;padding:0 24px 48px;gap:72px;max-width:640px}
+.case-study h2{font-size:30px;line-height:36px;font-weight:900}
+.case-study h3{font-size:23px;line-height:1.2}
+.case-study .case-hero{gap:28px}
+.case-title{gap:16px;min-height:0}
+.case-title h1{font-size:44px;line-height:50px;letter-spacing:0}
+.case-title p{font-size:30px;line-height:37px;letter-spacing:0}
+.desktop-break{display:none}
+.overview{gap:24px}
+.context{display:flex;flex-direction:column;gap:16px}
+.case-study .context h2{font-size:14px;line-height:22px;gap:16px}
+.context p{font-size:16px;line-height:26px;font-weight:500}
+.facts{gap:28px;padding-block:16px}
+.facts>div{display:flex;flex-direction:column;gap:8px}
+.facts dt{font-size:14px;line-height:22px;color:#b0b0b0}
+.facts dd,.facts>div:nth-child(n+3) dd{font-size:19px;line-height:28px;font-weight:600}
+.facts small{font:500 14px/23px Gilroy,sans-serif;margin-top:8px}
+.facts>div:nth-child(2) dd,.facts>div:nth-child(2) small{font-family:Inter,sans-serif;font-weight:400}
+.contribution{gap:24px}
+.contribution-grid{display:flex;flex-direction:column;gap:24px}
+.contribution article{width:100%;padding:20px;min-height:0}
+.badge{font-size:12px;line-height:21px;padding:10px 14px;gap:10px;margin-bottom:22px}
+.badge img{width:21px;height:21px}
+.contribution article h3{font-size:23px;line-height:28px;margin-bottom:22px}
+.contribution article p{font-size:14px;line-height:23px;letter-spacing:0}
+.result-arrow{height:40px;padding:0;width:100%}
+.arrow-desktop{display:none}.arrow-mobile{display:block;transform:rotate(90deg);align-self:center}
+.journey{gap:24px}
+.journey>h2{margin-bottom:0}
+.milestone{font-size:17px;line-height:21px;gap:12px}
+.milestone b{font-size:12px;line-height:16px}
+.journey-card{padding:20px;min-height:0;gap:24px;display:flex}
+.journey-card h3{font-size:23px;line-height:28px}
+.journey-card picture{position:static;width:100%}
+.journey-card p{font-size:14px;line-height:23px}
+.case-study .project-story{margin-top:0;gap:24px}
+.case-study .onboarding{margin-top:-48px}
+.project-story h2{font-size:30px;line-height:36px}
+.project-story .milestone{margin-bottom:0}
+.feedback,.food-discussion{width:100%}
+.case-study .nda{font-size:14px;line-height:23px;align-self:stretch;margin-top:0}
+.food-features>p+p{margin-top:24px}
+.food-features ol{padding-left:23px;display:flex;flex-direction:column;gap:14px;font-size:14px;line-height:23px;margin-top:24px}
+.plus-description>h3{font-size:23px;line-height:28px;margin-top:24px;margin-bottom:24px;font-weight:900}
+.press{gap:24px}
+.case-study .press h2{font-size:23px;line-height:28px}
+.press-grid{display:flex;flex-direction:column;gap:24px}
+.press-grid article{width:100%;min-height:416px;padding:18px 16px 24px}
+.press-grid img{height:240px;margin-bottom:29px}
+.press-grid article:nth-child(2) img{height:223px}
+.case-study .press-grid h3{font-size:22px;line-height:30px}
+.learnings{gap:24px}
+.learnings>p{line-height:26px}
+.learnings ul{gap:32px;padding-left:20px}
+.learnings li::marker{font-size:23px}
+.case-study .learnings h3{font:700 23px/1.2 Inter,sans-serif;letter-spacing:0}
+.learnings li p{margin-top:12px;line-height:26px;max-width:none}
+.learning-art{position:static;align-self:flex-end;width:154px;height:154px}
+.case-study .memories{gap:24px}
+.case-study .memories>h2{font-size:30px;line-height:36px;font-weight:900}
+.memories>p{line-height:26px}
+.memory-grid{display:flex;flex-direction:column;gap:32px;padding:16px;border-width:2px;margin-top:0}
+.memory-grid figure{width:100%}
+.memory-grid h3{font:700 23px/1.2 Inter,sans-serif;white-space:normal;margin-bottom:12px}
+.memory-grid img{aspect-ratio:auto}
+.cricket img{height:248px}
+.workspace img,.handoff img{height:250px}
+.cricket figcaption{font-size:14px;line-height:23px;margin-top:12px}
+.rocky img{max-width:none;height:174px}
+.rocky figcaption{font-size:16px;line-height:26px;white-space:normal;margin-top:12px}
+.case-study .case-contact{display:flex;flex-direction:column;gap:24px;align-items:stretch}
+.case-contact>img{width:230px;height:230px;align-self:center}
+.case-study .case-contact h2{font-size:28px;line-height:36px;letter-spacing:5.04px;margin-bottom:24px}
+.case-contact p{font-size:16px;line-height:26px}
+}
+@media(min-width:761px){.case-title{height:177px;min-height:177px;gap:40px}.case-title h1{line-height:20px}.journey-card picture{width:315px}.case-study .onboarding{max-width:1194px}.case-study .onboarding>p{max-width:1120px}.case-study .onboarding .milestone{max-width:1120px}}
+.case-study .badge-icon{width:24px;flex-shrink:0}
+.case-study .badge-icon img{width:auto;height:auto;max-width:none}
+@media(max-width:760px){.case-study .badge-icon{width:21px}}

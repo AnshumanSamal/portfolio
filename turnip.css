@@ -1,0 +1,93 @@
+.turnip-page{display:block;height:auto;overflow:visible;background:#f7f7f2;color:#464644;font:400 14px/normal 'IBM Plex Mono',monospace}
+.turnip-page .site-header{max-width:1378px;margin-inline:auto}
+.turnip-back{display:flex;gap:10px;align-items:center;max-width:1278px;height:55px;margin:15px auto 0;font:400 14px/35px 'IBM Plex Mono',monospace}
+.turnip-back span{font-size:24px}
+.turnip-main{display:flex;flex-direction:column;gap:100px;width:100%;max-width:1378px;margin:69px auto 0;padding:0 48px 80px;overflow:visible;min-height:0}
+:where(.turnip-main) p,:where(.turnip-main) h1,:where(.turnip-main) h2,:where(.turnip-main) h3,:where(.turnip-main) ul,:where(.turnip-main) ol{margin:0;font:inherit;letter-spacing:normal;color:inherit}
+.turnip-main ul,.turnip-main ol{padding:0;list-style-position:outside}
+.turnip-main li{margin:0}
+:where(.turnip-main *){box-sizing:border-box;border-width:0;border-style:solid}
+.turnip-main .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.mobile-version{display:none}
+.turnip-hero{width:851px;max-width:100%;align-self:center}
+.art-box{position:relative;min-width:0;width:100%;overflow:hidden;container-type:inline-size}
+.design-art{position:absolute;top:0;left:0;transform-origin:top left;transform:scale(var(--art-scale,1));pointer-events:none;isolation:isolate}
+.design-art img{display:block}
+.intro-copy{display:flex;flex-direction:column;gap:20px;margin-top:0}
+.turnip-main .intro-copy p{font:400 20px/1.5 'IBM Plex Mono',monospace}
+.turnip-carousel{margin-top:-40px;min-width:0;position:relative}
+.carousel-window{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;outline-offset:6px}
+.carousel-track,.carousel-group{display:flex;width:max-content;align-items:flex-start}
+.carousel-group{gap:30px;padding-right:30px}
+.screen-card{flex:none;width:350px;overflow:hidden;border-radius:6px}
+.carousel-track.is-animated{animation:turnip-scroll var(--duration,140s) linear infinite;will-change:transform}
+.carousel-window.is-running{overflow:hidden}
+.carousel-window:hover .carousel-track,.carousel-window:focus-within .carousel-track,.carousel-track.is-paused{animation-play-state:paused}
+@keyframes turnip-scroll{to{transform:translateX(-50%)}}
+.carousel-toggle{position:relative;display:block;margin:12px 0 0 auto;padding:8px 12px;background:transparent;border:1px solid #a1a0a6;border-radius:20px;color:#464644;font:400 11px/16px 'IBM Plex Mono',monospace;cursor:pointer}
+.carousel-toggle[hidden]{display:none}
+.turnip-overview,.story-section{display:flex;flex-direction:column;gap:60px;min-width:0}
+.turnip-overview{margin-top:-40px}
+.turnip-main .story-section>h2{font:700 64px/1.3 'IBM Plex Mono',monospace}
+.figma-copy{width:100%;min-width:0}
+.figma-copy>div{height:auto}
+.figma-copy *{max-width:100%}
+.figma-copy p{white-space:normal}
+.figma-copy img{max-width:none}
+.figma-copy>div>div{flex-shrink:1}
+.figma-copy>div>div>p:last-child{flex-shrink:1}
+.story-illustration{display:block;width:100%;aspect-ratio:1282/702;object-fit:cover;border-radius:10px}
+.screen-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,350px));justify-content:space-between;align-items:start;gap:60px 30px;padding-block:40px}
+.screen-gallery .screen-card{width:100%}
+.turnip-contact{display:grid;grid-template-columns:400px minmax(0,1fr);gap:100px;align-items:center;padding-inline:37px}
+.turnip-contact>img{width:400px;height:400px;object-fit:contain}
+.turnip-main .turnip-contact h2{font:700 50px/1.2 'IBM Plex Mono',monospace;letter-spacing:10px;margin-bottom:20px}
+.turnip-main .turnip-contact p{font:400 20px/30px 'IBM Plex Mono',monospace;letter-spacing:.2px}
+.turnip-contact a{font-weight:700;overflow-wrap:anywhere}
+@media(min-width:761px) and (max-width:1377px){.turnip-back{margin-inline:50px}.turnip-main .story-section>h2{font-size:clamp(40px,4.64vw,64px)}.turnip-contact{grid-template-columns:32% 1fr;gap:50px;padding:0}.turnip-contact>img{width:100%;height:auto}.turnip-main .turnip-contact h2{font-size:36px;letter-spacing:6px}.figma-copy>div>div{gap:24px}.figma-copy>div>div>div{flex-shrink:1}}
+@media(max-width:760px){
+.turnip-page .site-header{margin-top:0;height:124px;min-height:0;padding:18px 24px 12px;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:12px;flex-wrap:nowrap}
+.turnip-page .site-header nav{width:100%;justify-content:space-between;gap:0;font-size:12px;line-height:16px;letter-spacing:0}
+.turnip-page .site-header nav a{height:40px;padding:12px 0}
+.turnip-back{margin:0 24px;height:61px;font-size:12px;line-height:16px}
+.turnip-main{margin-top:40px;padding:0 24px 48px;gap:40px;max-width:600px}
+.desktop-version{display:none}.mobile-version{display:block}
+.turnip-hero{width:100%}.mobile-heading{display:flex;flex-direction:column;gap:20px;align-items:center}.mobile-heading .art-box{width:182.961px}
+.turnip-main .hero-headline{font:500 28px/1.2 Rubik,sans-serif;text-align:center}
+.turnip-main .hero-subtitle{font:400 13px/22px Inter,sans-serif;text-align:center}
+.turnip-main .intro-copy p{font:400 14px/23px 'IBM Plex Mono',monospace}
+.turnip-carousel{margin-top:0}.carousel-group{gap:10px;padding-right:10px}.screen-card{width:100px;border-radius:2px}.carousel-toggle{font-size:10px;padding:4px 10px}
+.turnip-overview{margin-top:0;gap:32px}.story-section{gap:40px}
+.turnip-main .story-section>h2{font-size:32px;line-height:42px}
+.story-illustration{height:400px;aspect-ratio:auto}
+.screen-gallery{grid-template-columns:repeat(3,minmax(0,100px));gap:32px 12px;padding:0}
+.turnip-contact{display:flex;flex-direction:column;gap:24px;align-items:stretch;padding:0}
+.turnip-contact>img{width:230px;height:230px;align-self:center}
+.turnip-main .turnip-contact h2{font:400 28px/36px 'Russo One',sans-serif;letter-spacing:5px;margin-bottom:24px}
+.turnip-main .turnip-contact p{font-size:14px;line-height:23px}
+}
+@media(prefers-reduced-motion:reduce){.carousel-track.is-animated{animation:none;transform:none}.carousel-window.is-running{overflow-x:auto}}
+.turnip-main h2{height:auto}
+@media(min-width:761px) and (max-width:1377px){.blueprint-layout>.desktop-version{display:none}.blueprint-layout>.mobile-version{display:block}}
+.figma-copy li{--list-marker-font-size:14px}
+.figma-copy li::marker{font-size:14px}
+
+/* Keep mobile prose markers inside the content gutter with readable item spacing. */
+@media(max-width:760px){
+.turnip-main .figma-copy ul,.turnip-main .figma-copy ol{padding-inline-start:22px;list-style-position:outside;line-height:1.6}
+.turnip-main .figma-copy li{margin:0;padding-inline-start:2px;line-height:1.6}
+.turnip-main .figma-copy li+li{margin-top:6px}
+}
+
+/* One shared grid keeps project labels and values aligned at every width. */
+.turnip-overview .overview-details{display:grid;gap:32px;margin:0;font:400 20px/1.65 'IBM Plex Mono',monospace}
+.overview-details .overview-detail{display:grid;grid-template-columns:160px minmax(0,1fr);gap:32px;align-items:start}
+.overview-details dt{font-weight:700;white-space:nowrap}
+.overview-details dd{margin:0;min-width:0;overflow-wrap:break-word}
+@media(max-width:760px){
+.turnip-overview .overview-details{gap:24px;font-size:14px;line-height:1.65}
+.overview-details .overview-detail{grid-template-columns:minmax(0,1fr);gap:8px}
+}
+/* Defer off-screen gallery rendering while preserving each screen's layout. */
+.screen-gallery>.screen-card{content-visibility:auto;contain-intrinsic-size:auto 758px}
+.turnip-page{overflow-x:clip}
